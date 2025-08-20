@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "chmod": "^0.2.1",
+    "pandas": "^0.0.3"
+  }
+}

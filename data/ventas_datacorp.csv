@@ -1,0 +1,1001 @@
+fecha,producto,categoria,precio,cantidad,region,tienda
+Wed Jul 09 2025 12:03:19 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1043.5007329333214,3,Norte,Online
+Sun Aug 17 2025 08:36:33 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1062.8387172555156,1,Norte,Outlet
+Wed Jun 04 2025 01:30:45 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,2104.380460891827,1,Sur,Flagship Store
+Sun Aug 17 2025 07:33:46 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,153.50839862758463,2,Norte,Centro Comercial
+Tue Jun 24 2025 01:36:57 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,620.5553385356458,2,Este,Online
+Mon May 12 2025 19:07:01 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,74.87453787988377,1,Norte,Centro Comercial
+Wed Apr 02 2025 19:59:58 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1567.8245084160349,1,Oeste,Centro Comercial
+Sat Jan 11 2025 12:32:37 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,364.58264661104823,3,Este,Centro Comercial
+Sun Aug 17 2025 12:06:11 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2336.871074538881,2,Este,Outlet
+Sun Jul 06 2025 21:50:48 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,296.498322255413,2,Este,Centro Comercial
+Thu Jul 03 2025 23:29:14 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1221.6058135409667,3,Este,Flagship Store
+Tue Jun 17 2025 14:17:58 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2399.287102119198,2,Oeste,Flagship Store
+Tue Mar 25 2025 18:38:40 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,125.87810905875878,3,Sur,Online
+Mon Jun 16 2025 00:05:54 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1024.6644007129653,1,Oeste,Online
+Wed Jul 30 2025 17:55:33 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2338.89518981434,1,Este,Flagship Store
+Sun Feb 02 2025 20:08:21 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1541.4463323313553,1,Este,Online
+Wed Jun 04 2025 01:17:32 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,116.71083328592147,1,Este,Outlet
+Fri Aug 15 2025 12:53:42 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,431.816538032606,3,Este,Outlet
+Thu Feb 27 2025 02:21:50 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,818.8050897858196,1,Oeste,Flagship Store
+Fri Aug 01 2025 11:59:48 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1989.5513725819967,2,Oeste,Online
+Tue Jul 22 2025 15:11:53 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,954.251515415842,1,Norte,Flagship Store
+Sun Jun 15 2025 02:31:13 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,770.1971460417429,2,Sur,Centro Comercial
+Tue Jul 08 2025 17:07:37 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,128.8083267641626,3,Oeste,Online
+Mon Aug 04 2025 05:59:22 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1778.178625551037,3,Norte,Outlet
+Thu Jun 26 2025 10:06:04 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,745.9168470909751,3,Este,Flagship Store
+Fri Apr 04 2025 18:40:32 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1050.698011526475,3,Oeste,Flagship Store
+Sat Jun 28 2025 02:49:17 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2157.1248592989255,2,Sur,Outlet
+Thu Nov 07 2024 19:56:18 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1322.6062654276288,3,Norte,Outlet
+Sun Aug 17 2025 08:06:56 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1870.043151653503,2,Este,Outlet
+Fri Jun 20 2025 17:56:57 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,411.29255918756513,2,Norte,Outlet
+Thu May 29 2025 23:16:07 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,895.5881386800094,3,Oeste,Outlet
+Tue Jun 24 2025 05:59:32 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1501.48714686639,1,Norte,Centro Comercial
+Mon Aug 11 2025 03:54:28 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1649.0620012549844,3,Sur,Flagship Store
+Fri Dec 27 2024 00:33:48 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2123.845645671133,3,Este,Flagship Store
+Tue Apr 22 2025 08:34:15 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,845.4548610147502,2,Oeste,Centro Comercial
+Fri Jun 13 2025 06:03:10 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1787.9593737266268,3,Oeste,Online
+Mon Aug 04 2025 03:18:42 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,391.952205129417,3,Oeste,Outlet
+Thu Aug 07 2025 08:44:47 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,597.4442349764663,1,Este,Online
+Tue Aug 05 2025 17:46:05 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,185.8396158006642,3,Oeste,Outlet
+Tue Mar 11 2025 09:12:55 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,543.5155355353997,1,Este,Outlet
+Sun Aug 03 2025 07:18:36 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2262.830407099449,3,Oeste,Online
+Thu May 29 2025 12:20:18 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2343.6808023815215,3,Este,Outlet
+Tue Aug 19 2025 03:49:19 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,2053.6515748079846,2,Este,Centro Comercial
+Mon May 19 2025 18:07:12 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1367.2406181132708,3,Sur,Centro Comercial
+Mon Aug 11 2025 17:18:51 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,2312.326284966333,3,Norte,Flagship Store
+Wed Dec 11 2024 09:19:21 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1319.9423565794168,2,Oeste,Flagship Store
+Sun Aug 17 2025 18:32:35 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,942.3147042862262,3,Este,Centro Comercial
+Tue Jul 29 2025 21:43:32 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1848.3146795753512,2,Norte,Online
+Fri Jun 20 2025 11:24:18 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,584.8676757462134,3,Oeste,Flagship Store
+Thu Mar 20 2025 18:40:39 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,2255.141681030591,1,Este,Centro Comercial
+Sat Mar 29 2025 05:58:41 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2213.1121193948325,2,Sur,Centro Comercial
+Mon May 05 2025 16:34:35 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2394.4548164393213,2,Norte,Outlet
+Thu Jul 17 2025 11:02:39 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1285.6546538140149,2,Sur,Flagship Store
+Thu May 29 2025 07:52:08 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,2159.313059093053,1,Sur,Centro Comercial
+Sat Jul 19 2025 17:58:15 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2402.4066794653295,2,Sur,Outlet
+Fri Jul 25 2025 06:36:36 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,817.4456377614383,2,Norte,Online
+Mon Aug 11 2025 08:39:15 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,722.6166100881196,1,Este,Online
+Tue Aug 19 2025 02:45:53 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,279.7541133383646,1,Norte,Online
+Wed Aug 13 2025 07:39:01 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2055.0858861637057,2,Norte,Online
+Thu Jul 03 2025 07:18:29 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1991.0678136099361,1,Este,Outlet
+Mon Jun 09 2025 06:56:28 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1772.254159067478,3,Norte,Centro Comercial
+Fri Jul 11 2025 11:35:53 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1060.5715688025193,3,Sur,Centro Comercial
+Tue Jul 22 2025 06:05:11 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1148.1024590422494,2,Norte,Outlet
+Sat Aug 09 2025 02:45:07 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,2204.1145499238864,1,Este,Centro Comercial
+Mon Aug 18 2025 07:48:19 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,821.7130885678461,1,Norte,Centro Comercial
+Wed May 28 2025 14:19:47 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1636.3288978145272,1,Norte,Centro Comercial
+Wed Jun 04 2025 03:24:28 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1611.0928539584324,1,Este,Centro Comercial
+Sun Apr 20 2025 09:54:37 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1383.9624884364953,1,Sur,Online
+Sat Jan 25 2025 11:33:29 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,791.635511524406,3,Norte,Flagship Store
+Fri May 16 2025 23:33:42 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,526.5178792399875,1,Norte,Flagship Store
+Tue Mar 25 2025 10:53:45 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2298.11844919911,2,Norte,Centro Comercial
+Tue May 27 2025 13:02:43 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1944.3027051345687,1,Norte,Outlet
+Mon Apr 28 2025 07:40:16 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2403.3996543970325,3,Sur,Outlet
+Mon Aug 18 2025 23:20:21 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2063.8193662311355,1,Este,Outlet
+Wed Apr 09 2025 18:14:36 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1276.7657070741257,1,Sur,Online
+Sun Dec 01 2024 18:00:37 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,2244.804656723984,3,Sur,Online
+Wed Jul 23 2025 13:58:41 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2107.634495841767,3,Oeste,Outlet
+Mon Aug 04 2025 21:46:31 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,703.9456990916674,1,Sur,Flagship Store
+Tue Jul 01 2025 10:40:51 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1299.5733440420738,2,Oeste,Centro Comercial
+Thu Jul 17 2025 20:28:04 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1071.8221393572985,3,Sur,Centro Comercial
+Tue Nov 19 2024 18:15:00 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,989.0752738721543,2,Este,Flagship Store
+Mon Aug 11 2025 04:47:26 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1421.4955865520476,1,Sur,Outlet
+Fri May 02 2025 17:42:10 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,428.21264732362306,3,Este,Flagship Store
+Fri Apr 18 2025 13:06:27 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2035.3923541974884,2,Oeste,Online
+Sun Mar 16 2025 22:19:27 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,525.2826180737984,2,Sur,Outlet
+Tue Aug 19 2025 16:56:25 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,798.1423600136338,2,Sur,Outlet
+Fri Jun 20 2025 03:47:23 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1866.9415730943488,2,Norte,Online
+Mon Mar 03 2025 14:53:31 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,2001.0095247484292,1,Este,Centro Comercial
+Sat Apr 05 2025 03:33:55 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1939.6208454751613,2,Norte,Online
+Sat Jul 19 2025 20:10:35 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1251.3436562897305,1,Sur,Online
+Wed Sep 04 2024 17:06:58 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,357.08446373144966,3,Norte,Online
+Tue Feb 25 2025 12:28:14 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,657.6422527387342,1,Sur,Outlet
+Tue Jul 01 2025 11:07:25 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,596.5945734888523,1,Este,Flagship Store
+Mon Jun 30 2025 14:36:11 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1723.2555110529631,1,Oeste,Flagship Store
+Mon Apr 07 2025 02:55:13 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1152.3076520959573,3,Oeste,Flagship Store
+Wed Jan 29 2025 14:02:14 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,260.62685623960317,3,Oeste,Flagship Store
+Sun Jul 27 2025 08:33:38 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1478.721808777516,3,Sur,Online
+Sun Jan 05 2025 06:32:09 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,889.4985950820455,1,Este,Flagship Store
+Wed Mar 19 2025 07:36:05 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1515.0860945774255,2,Oeste,Centro Comercial
+Thu Jul 03 2025 18:50:14 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,995.6119659271237,1,Norte,Centro Comercial
+Fri Aug 08 2025 11:35:38 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1928.236540563759,1,Norte,Outlet
+Tue Jun 24 2025 14:00:06 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1295.3767706103388,2,Norte,Flagship Store
+Sat Aug 09 2025 00:44:25 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1468.2498754075464,2,Sur,Flagship Store
+Mon Mar 10 2025 14:12:25 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1429.905211279033,2,Sur,Outlet
+Sun Jun 15 2025 17:54:04 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1372.502161199439,1,Este,Outlet
+Fri Jul 25 2025 18:46:26 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,247.6747319956431,3,Norte,Outlet
+Fri Jun 20 2025 10:41:54 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,281.0540413637036,1,Este,Online
+Thu Dec 26 2024 13:47:30 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,1959.8373493206575,1,Sur,Centro Comercial
+Sun Aug 10 2025 10:11:00 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2390.1703998811777,3,Sur,Outlet
+Tue Jan 14 2025 23:10:31 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2473.876049996989,2,Norte,Outlet
+Tue Jul 22 2025 06:02:31 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2127.297195935622,1,Sur,Online
+Tue Apr 08 2025 12:54:02 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,502.38052596234843,2,Sur,Online
+Mon Jun 30 2025 17:14:26 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,525.7989420360027,1,Norte,Online
+Wed May 28 2025 11:27:15 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1315.7659384506803,1,Sur,Outlet
+Sat Mar 29 2025 00:35:00 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1682.7817443141216,3,Norte,Outlet
+Mon Apr 21 2025 23:42:37 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1142.7721769548266,2,Este,Centro Comercial
+Tue Mar 25 2025 04:05:55 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,2178.4141730172582,2,Sur,Outlet
+Thu Jul 10 2025 19:06:24 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1932.6133962177562,1,Este,Online
+Thu Jul 10 2025 02:01:15 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,553.2748419439278,2,Oeste,Centro Comercial
+Sun Aug 17 2025 02:00:38 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1592.7349357887178,3,Sur,Centro Comercial
+Tue Jul 29 2025 13:05:52 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1511.2232844654334,3,Oeste,Flagship Store
+Wed Apr 09 2025 23:06:36 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,493.3128169338687,2,Norte,Online
+Thu Jul 17 2025 22:29:09 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1021.7026382603066,3,Oeste,Online
+Wed Jul 02 2025 13:32:00 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,226.09870023313294,3,Este,Online
+Sat Mar 08 2025 06:02:10 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2369.7813947847403,1,Oeste,Online
+Thu May 08 2025 18:54:06 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1910.4011863822143,1,Sur,Centro Comercial
+Sat Jun 14 2025 14:06:17 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1362.8462564164913,1,Sur,Centro Comercial
+Mon Apr 28 2025 02:00:16 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1986.8837159890013,1,Oeste,Outlet
+Mon Aug 11 2025 23:31:35 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1937.1207486343974,1,Sur,Outlet
+Mon Jan 20 2025 03:41:44 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1639.8246429968563,3,Norte,Outlet
+Fri Jun 13 2025 08:37:46 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1504.3637203586447,1,Oeste,Online
+Tue Apr 08 2025 21:07:16 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1389.0169537316272,1,Oeste,Flagship Store
+Fri May 23 2025 08:55:01 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,440.7805668685677,3,Este,Flagship Store
+Sat May 03 2025 04:25:27 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,995.779660413706,3,Este,Online
+Tue Dec 31 2024 10:15:57 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1562.1615460508317,1,Este,Flagship Store
+Tue Apr 08 2025 04:20:08 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,698.6329204368661,2,Sur,Centro Comercial
+Wed Apr 02 2025 13:31:16 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2102.405897804787,3,Sur,Centro Comercial
+Thu Jul 31 2025 03:10:30 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2317.0057297195935,3,Norte,Centro Comercial
+Fri Jun 13 2025 21:16:08 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,2097.833669565657,3,Oeste,Flagship Store
+Thu Aug 14 2025 09:30:04 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2367.8190742293336,1,Sur,Outlet
+Fri Jun 27 2025 17:34:00 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1975.9419410206585,3,Norte,Online
+Wed Jun 18 2025 10:52:25 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1552.1505451705123,3,Oeste,Outlet
+Thu Apr 10 2025 03:50:08 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,246.61121350466408,3,Norte,Online
+Tue Apr 08 2025 14:23:11 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,975.7762491685984,1,Sur,Outlet
+Fri Dec 20 2024 04:05:56 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1271.9621198239663,3,Norte,Online
+Tue Mar 18 2025 20:09:41 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1687.9452298229896,3,Sur,Outlet
+Fri May 16 2025 15:08:32 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2411.413637582937,3,Oeste,Outlet
+Wed Apr 30 2025 08:27:06 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1837.0108230735957,1,Sur,Flagship Store
+Fri Apr 18 2025 08:16:55 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,767.7479690224532,1,Oeste,Flagship Store
+Sat May 31 2025 17:31:19 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,398.4908078779548,1,Sur,Online
+Sat Jul 12 2025 10:56:03 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1670.278044940695,3,Este,Flagship Store
+Mon Jun 09 2025 00:42:13 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1706.6316911358847,2,Sur,Centro Comercial
+Tue Aug 19 2025 11:11:42 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1424.572180687351,1,Este,Flagship Store
+Mon Aug 18 2025 07:24:57 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1262.2501990589192,1,Norte,Outlet
+Mon Jun 23 2025 06:03:47 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,255.61078015777886,3,Norte,Flagship Store
+Sun Jul 27 2025 02:01:49 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,408.97527494325425,2,Sur,Centro Comercial
+Tue Mar 25 2025 20:31:06 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1735.6255704596392,1,Este,Centro Comercial
+Thu May 22 2025 03:43:54 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1702.3843512072438,2,Norte,Online
+Fri Aug 15 2025 22:06:43 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1860.3477761717184,1,Norte,Outlet
+Thu May 08 2025 19:08:51 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1243.4518013945847,2,Oeste,Flagship Store
+Tue Aug 05 2025 22:31:31 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,908.4957309672039,2,Norte,Flagship Store
+Sat Jul 12 2025 15:08:36 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,574.1289868558558,1,Norte,Flagship Store
+Tue Aug 12 2025 22:34:11 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,611.7082585923782,2,Oeste,Centro Comercial
+Fri Feb 14 2025 20:02:21 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1539.2741295477122,2,Sur,Outlet
+Tue Jul 29 2025 22:54:08 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,472.92871058594216,2,Este,Flagship Store
+Thu Nov 28 2024 08:56:37 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,279.26233607479287,2,Norte,Online
+Fri Jan 17 2025 03:29:31 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1640.8174829287484,3,Norte,Online
+Fri Jan 17 2025 00:13:42 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2225.6145711327017,1,Oeste,Flagship Store
+Thu Jul 17 2025 23:03:48 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2187.8208520358517,2,Sur,Outlet
+Sun Feb 02 2025 21:32:37 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1184.4755681615775,3,Sur,Flagship Store
+Sun Apr 06 2025 13:35:28 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,679.3297882588585,2,Sur,Centro Comercial
+Tue Jun 17 2025 19:56:22 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1690.736181078013,2,Sur,Online
+Sat Mar 29 2025 16:30:23 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,421.2401457328667,3,Sur,Outlet
+Sat Jul 26 2025 16:39:27 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2495.0047397738463,2,Norte,Online
+Sat Aug 09 2025 02:30:40 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,578.6160509746934,3,Sur,Online
+Sat Aug 02 2025 03:10:57 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,735.1913201297956,3,Norte,Flagship Store
+Wed Jan 15 2025 06:11:59 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1685.31319993459,1,Norte,Online
+Thu Apr 24 2025 17:19:33 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,242.24321671670882,1,Sur,Online
+Wed Jul 30 2025 15:37:56 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2028.2315594255144,2,Norte,Online
+Mon Oct 07 2024 19:30:01 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,784.3285692420047,3,Oeste,Centro Comercial
+Sat Jun 28 2025 22:37:52 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,552.3814444970974,2,Este,Centro Comercial
+Fri Jan 24 2025 18:22:54 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2462.717973105225,3,Este,Flagship Store
+Fri Jul 25 2025 23:56:21 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1577.6162125907542,2,Norte,Centro Comercial
+Sat Nov 09 2024 03:33:30 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,145.3320006045897,3,Oeste,Flagship Store
+Thu Aug 14 2025 18:13:58 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,763.1553971897524,3,Sur,Flagship Store
+Thu Jul 03 2025 13:08:25 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1534.1779738522248,3,Sur,Online
+Thu Jun 19 2025 11:20:11 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1181.9848336331747,3,Este,Flagship Store
+Sun Aug 17 2025 07:05:35 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1727.8743829052287,2,Este,Centro Comercial
+Wed Aug 13 2025 20:02:16 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1887.9309149834437,1,Norte,Centro Comercial
+Thu Aug 14 2025 04:44:42 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,759.3032528303418,1,Norte,Online
+Sat Aug 16 2025 18:15:02 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,718.0431088532966,2,Este,Online
+Fri Jul 11 2025 10:38:08 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,2457.2804541685464,3,Oeste,Online
+Sat Apr 19 2025 06:20:47 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2417.956655700928,3,Norte,Flagship Store
+Sat Jun 28 2025 21:40:31 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,204.1984675581571,2,Sur,Centro Comercial
+Tue Aug 05 2025 16:36:38 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1133.7359278687309,2,Norte,Online
+Wed Feb 05 2025 02:20:02 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2293.849501853108,2,Norte,Centro Comercial
+Thu Jun 19 2025 17:22:34 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2106.4461071908204,1,Sur,Centro Comercial
+Thu Jun 19 2025 10:38:34 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,687.5784341535731,3,Este,Online
+Sun May 25 2025 11:05:11 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,801.3197498247109,1,Sur,Online
+Tue Jun 24 2025 04:24:42 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,982.4963078386087,3,Norte,Outlet
+Tue May 27 2025 15:51:20 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1019.0972459259424,2,Norte,Online
+Sun Aug 17 2025 05:51:42 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,924.6971699679215,3,Sur,Flagship Store
+Tue Aug 19 2025 08:32:53 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1976.7981488245734,3,Este,Online
+Sun Aug 03 2025 03:49:28 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,394.2198373865132,3,Sur,Flagship Store
+Sun Jul 27 2025 01:20:37 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1117.720671820161,3,Este,Centro Comercial
+Fri Jun 13 2025 11:55:35 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,2054.910923295519,1,Este,Outlet
+Sun Aug 03 2025 23:09:05 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1423.7246243594675,1,Sur,Centro Comercial
+Thu Jul 10 2025 20:52:13 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,298.73349346668226,1,Norte,Online
+Wed Apr 30 2025 19:38:50 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,421.1435190636024,2,Norte,Online
+Sun Dec 15 2024 13:09:45 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1587.2795128474656,1,Sur,Online
+Sat Jun 14 2025 01:55:43 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,748.4747402724113,3,Este,Online
+Thu Aug 14 2025 00:05:55 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1749.1909542087706,2,Oeste,Online
+Sat Aug 09 2025 16:18:02 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2185.778557333763,2,Sur,Online
+Fri Dec 13 2024 10:07:27 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2311.130755967925,1,Sur,Flagship Store
+Thu Aug 14 2025 06:30:30 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,432.18817779449785,1,Oeste,Flagship Store
+Tue Apr 15 2025 17:18:31 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2258.7036399410354,1,Oeste,Outlet
+Mon Jul 14 2025 21:58:29 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,556.2482572749619,1,Norte,Outlet
+Wed Feb 05 2025 16:57:18 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2398.2794998555573,1,Oeste,Online
+Tue Feb 18 2025 21:56:21 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,117.11002276514537,3,Oeste,Online
+Tue Jun 10 2025 21:11:00 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,84.26714057422829,2,Este,Centro Comercial
+Wed Apr 09 2025 17:35:12 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1164.0568678909929,2,Norte,Online
+Mon Aug 18 2025 15:39:41 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1969.9682640114488,2,Oeste,Centro Comercial
+Fri Jul 11 2025 13:14:52 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2468.5641714454077,3,Oeste,Centro Comercial
+Sat Jan 04 2025 08:39:28 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,743.4546305243566,1,Este,Centro Comercial
+Sat Aug 09 2025 00:53:37 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1338.2293295976044,3,Sur,Outlet
+Wed Aug 13 2025 21:51:40 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,739.0851478981467,2,Sur,Online
+Wed Feb 19 2025 06:50:58 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2061.5223706882116,1,Norte,Online
+Mon Apr 14 2025 22:42:29 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1205.8669276337296,3,Sur,Outlet
+Tue Jul 01 2025 07:04:06 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2171.829511728331,1,Este,Flagship Store
+Thu May 22 2025 20:42:01 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,2080.3102361981555,3,Este,Centro Comercial
+Tue Jul 15 2025 19:57:20 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,546.9493683790811,1,Oeste,Outlet
+Sun Oct 20 2024 12:14:01 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1233.3470795739343,1,Oeste,Flagship Store
+Fri Jan 17 2025 16:32:19 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1366.610037318446,2,Sur,Online
+Fri Aug 15 2025 13:37:14 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,773.1083625511441,1,Sur,Flagship Store
+Tue Jan 28 2025 13:38:49 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,854.6157752018042,3,Sur,Outlet
+Sat Jun 14 2025 09:12:49 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,2300.1607569207545,1,Oeste,Outlet
+Wed Apr 09 2025 12:23:14 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1094.2337418546117,1,Oeste,Flagship Store
+Sun Jan 26 2025 22:46:06 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1672.3031480909362,3,Este,Flagship Store
+Wed Nov 13 2024 14:31:10 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1413.9784738014164,1,Este,Outlet
+Sat Aug 02 2025 21:19:26 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,652.8991487847558,1,Sur,Online
+Wed May 07 2025 00:15:58 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1382.5260648765704,1,Sur,Outlet
+Sat Aug 16 2025 04:32:29 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,491.1525253543724,2,Este,Online
+Fri Aug 01 2025 01:05:37 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2322.4206257432525,3,Norte,Flagship Store
+Sat Jun 21 2025 21:20:38 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,663.0490272194365,1,Sur,Online
+Sun May 11 2025 09:40:30 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1999.6057954434855,3,Sur,Flagship Store
+Mon Jun 16 2025 19:55:51 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1516.145134225723,1,Norte,Centro Comercial
+Sat Jul 05 2025 05:16:12 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1045.3652588827774,2,Norte,Centro Comercial
+Sat Nov 30 2024 01:58:46 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,2181.9409848221158,1,Sur,Flagship Store
+Wed Feb 05 2025 02:12:04 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,675.9627399237024,3,Sur,Flagship Store
+Sun Jun 01 2025 04:34:37 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1740.630135717663,2,Este,Outlet
+Mon Apr 07 2025 05:25:11 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2473.978576003518,1,Sur,Flagship Store
+Sat May 24 2025 06:49:36 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1801.661989098111,1,Este,Centro Comercial
+Sun Jul 27 2025 07:38:06 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,485.91084174595255,2,Oeste,Online
+Fri Aug 15 2025 12:41:12 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,470.7162237680843,1,Sur,Flagship Store
+Sun May 04 2025 01:38:23 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,221.43778847771972,2,Sur,Flagship Store
+Fri Aug 15 2025 01:02:40 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,2007.2112571711896,3,Este,Outlet
+Tue May 13 2025 13:34:47 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1984.5523852485237,2,Este,Outlet
+Sun Jul 06 2025 09:03:21 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,951.4921117678881,3,Norte,Flagship Store
+Mon Jul 28 2025 02:05:03 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,636.8952229870184,3,Este,Flagship Store
+Tue May 27 2025 22:48:42 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1814.6298968086676,3,Norte,Outlet
+Sun May 18 2025 04:13:05 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,90.6798537405778,1,Sur,Flagship Store
+Fri Dec 20 2024 05:05:39 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1174.0452087315794,3,Este,Flagship Store
+Wed Jul 23 2025 10:24:20 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,900.718722936628,2,Norte,Centro Comercial
+Wed May 21 2025 04:05:15 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,292.3853320291571,1,Sur,Outlet
+Fri Jan 03 2025 16:28:23 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,574.4284389357151,1,Oeste,Centro Comercial
+Mon Jul 28 2025 03:49:10 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,757.0042500151833,1,Sur,Online
+Fri Jun 13 2025 23:33:33 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,953.5411939311684,3,Sur,Online
+Mon Aug 04 2025 07:33:12 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,593.441252352665,2,Este,Online
+Fri Jul 11 2025 05:04:41 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,709.78177129346,2,Este,Outlet
+Fri Aug 01 2025 06:48:40 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,486.91720867706283,1,Oeste,Flagship Store
+Wed Jun 25 2025 12:47:51 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1437.6910751521214,3,Oeste,Outlet
+Fri Apr 18 2025 23:03:15 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,322.42158511145624,3,Norte,Outlet
+Tue Aug 19 2025 09:52:20 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1845.0813594912618,3,Oeste,Outlet
+Sat Jun 28 2025 20:58:10 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2308.2751701080106,2,Sur,Outlet
+Sat Jul 19 2025 11:16:57 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1057.925576571633,1,Norte,Outlet
+Thu Jun 12 2025 16:56:30 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,381.0227077110956,3,Sur,Outlet
+Fri Mar 07 2025 07:46:11 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1576.5548529663051,3,Norte,Centro Comercial
+Wed Feb 19 2025 09:34:02 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,1948.1144209810213,3,Este,Outlet
+Tue Jul 22 2025 18:18:04 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1196.768154598087,2,Oeste,Flagship Store
+Sat Jun 14 2025 05:24:36 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,865.4835495394452,3,Este,Online
+Mon Aug 11 2025 14:04:33 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,230.1328069694866,1,Norte,Centro Comercial
+Wed Jul 16 2025 06:40:15 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,487.9070809527476,3,Norte,Flagship Store
+Wed Aug 13 2025 12:21:23 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1677.333121279458,2,Sur,Outlet
+Sun Jun 29 2025 16:53:25 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,484.7200248132034,2,Este,Centro Comercial
+Mon Jul 07 2025 22:00:31 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,159.25440643327215,2,Norte,Online
+Mon Nov 18 2024 03:30:28 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1295.272538859886,1,Este,Outlet
+Fri Jul 25 2025 09:31:55 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1880.644892697596,1,Norte,Online
+Sun Aug 10 2025 20:57:14 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,854.4290971692877,2,Este,Flagship Store
+Thu Jun 05 2025 03:03:06 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1862.5739150415434,1,Oeste,Centro Comercial
+Wed Apr 30 2025 21:37:09 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1070.360516505256,3,Oeste,Centro Comercial
+Tue Jul 29 2025 12:52:44 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1533.6771178725855,2,Norte,Centro Comercial
+Sat Aug 16 2025 23:52:35 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,289.60628256109663,1,Sur,Outlet
+Wed Aug 13 2025 14:16:54 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,589.9210153538577,3,Sur,Outlet
+Wed Jul 23 2025 03:13:57 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1823.1270286242404,3,Sur,Online
+Wed May 14 2025 18:03:20 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,235.26750923283464,3,Sur,Outlet
+Wed Jul 30 2025 07:51:24 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,563.971044495701,1,Este,Outlet
+Sun Jul 20 2025 10:53:56 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,490.6904665929419,3,Este,Outlet
+Tue Nov 05 2024 22:41:14 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,401.3103510259976,3,Oeste,Outlet
+Sat Jul 12 2025 21:45:00 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,878.4420916963351,1,Este,Outlet
+Sat Apr 19 2025 05:35:20 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1782.4762792301146,2,Este,Flagship Store
+Tue Aug 19 2025 15:51:47 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1891.12917089074,3,Norte,Flagship Store
+Sun Aug 17 2025 12:40:11 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,667.2895209360836,2,Este,Outlet
+Mon Jul 21 2025 17:26:11 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1829.071970833793,1,Sur,Outlet
+Sat Mar 29 2025 16:20:20 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1939.8385040523247,1,Este,Outlet
+Mon Jul 07 2025 19:42:22 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1140.3395469743018,2,Sur,Outlet
+Sat Jul 05 2025 12:46:22 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2492.6682002902785,1,Sur,Flagship Store
+Mon Feb 03 2025 18:16:37 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1918.7440671846962,1,Sur,Outlet
+Sun May 25 2025 05:40:56 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,2467.0781104438843,1,Oeste,Online
+Tue Oct 29 2024 10:44:50 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,645.67561960771,2,Este,Outlet
+Sat Jul 19 2025 11:53:05 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,807.282351373177,3,Norte,Centro Comercial
+Sun Aug 03 2025 11:30:37 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,556.3343052596858,3,Oeste,Centro Comercial
+Tue Apr 22 2025 04:32:40 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1738.9326403852886,1,Oeste,Centro Comercial
+Mon Jul 14 2025 01:42:15 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,423.56266006374716,2,Oeste,Flagship Store
+Wed May 07 2025 19:44:32 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1519.7010909054281,2,Oeste,Online
+Tue Jul 29 2025 22:54:31 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,438.77306091323936,3,Norte,Centro Comercial
+Wed Sep 25 2024 14:11:31 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,996.1449367072823,1,Oeste,Flagship Store
+Thu Jun 12 2025 06:14:35 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,402.0196087364272,3,Este,Online
+Thu Mar 27 2025 14:38:17 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,882.005716628766,2,Este,Flagship Store
+Sun Dec 22 2024 04:23:44 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1247.5464061931925,1,Norte,Centro Comercial
+Mon Aug 18 2025 17:11:07 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,950.179665227492,1,Este,Online
+Wed Jun 04 2025 16:41:25 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1002.1992185225569,3,Sur,Online
+Mon Apr 28 2025 02:30:20 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1640.7000082805062,1,Oeste,Centro Comercial
+Thu May 29 2025 14:28:07 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2133.56471109453,1,Norte,Centro Comercial
+Sun Jul 06 2025 08:07:57 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,181.80652160225156,2,Este,Online
+Tue May 13 2025 10:51:05 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1660.0906299220646,3,Sur,Outlet
+Tue Aug 05 2025 20:00:39 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2321.1406850582785,3,Oeste,Online
+Sat May 31 2025 05:45:19 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1470.9055048479272,3,Sur,Flagship Store
+Sat Aug 02 2025 10:58:07 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1738.9496329925425,3,Norte,Flagship Store
+Thu Nov 28 2024 07:32:52 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1514.8554463445037,1,Oeste,Outlet
+Wed Aug 13 2025 00:48:22 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,284.1984691082293,3,Oeste,Flagship Store
+Fri Mar 21 2025 11:01:11 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,866.5101205004175,3,Este,Centro Comercial
+Wed Aug 06 2025 22:52:16 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1532.86144469293,3,Sur,Flagship Store
+Thu Jul 31 2025 23:35:05 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1982.6319880050924,3,Este,Online
+Sun Jun 15 2025 05:53:00 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1020.575984812515,3,Oeste,Flagship Store
+Sun Jun 01 2025 16:18:58 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,347.98135205826617,1,Este,Outlet
+Thu May 08 2025 14:57:00 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,512.4420626789793,2,Oeste,Online
+Mon Aug 04 2025 10:15:13 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,129.451856182381,2,Norte,Outlet
+Thu Aug 14 2025 03:41:07 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,1496.4396490135473,3,Este,Online
+Wed May 21 2025 11:03:50 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,131.055653352168,2,Oeste,Online
+Thu Aug 14 2025 17:38:23 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,105.55880327909065,1,Sur,Online
+Sun Aug 10 2025 09:13:31 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1995.0236642357054,3,Sur,Outlet
+Sun Jan 19 2025 13:15:14 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1908.8549042356435,2,Norte,Centro Comercial
+Tue Jul 15 2025 22:00:52 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,381.25831824739186,3,Norte,Outlet
+Sun Mar 02 2025 14:44:16 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1264.7540363740482,2,Oeste,Flagship Store
+Sat Feb 08 2025 19:44:03 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1594.4918485222702,2,Este,Flagship Store
+Mon Jul 14 2025 12:28:37 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,455.5590671598233,3,Este,Outlet
+Thu Dec 19 2024 15:09:58 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2343.813137654104,1,Oeste,Centro Comercial
+Sun Nov 10 2024 16:17:55 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,579.3742896463901,2,Oeste,Centro Comercial
+Sun Apr 20 2025 21:35:14 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1253.906943947646,2,Oeste,Outlet
+Fri May 09 2025 16:07:53 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1857.431863148328,2,Oeste,Outlet
+Tue Aug 12 2025 01:05:42 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1404.3718780865195,3,Norte,Online
+Thu May 08 2025 15:37:14 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2213.3563048479346,1,Norte,Online
+Thu May 29 2025 20:05:32 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,914.232112262794,1,Este,Outlet
+Wed Jun 11 2025 10:32:48 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1382.151071922076,1,Este,Flagship Store
+Wed Aug 06 2025 13:45:43 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,160.30138538305886,3,Oeste,Centro Comercial
+Sat Jul 19 2025 10:54:19 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1852.6692769733236,3,Este,Outlet
+Tue Aug 19 2025 08:42:31 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2415.447264118268,2,Norte,Centro Comercial
+Fri Aug 01 2025 06:00:43 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,179.33250292684562,2,Norte,Flagship Store
+Thu Jul 24 2025 05:09:16 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1886.9572490355627,1,Oeste,Online
+Fri Mar 21 2025 13:09:06 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1725.7134432395596,2,Este,Centro Comercial
+Sun Aug 03 2025 01:28:07 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1786.5002896182273,2,Oeste,Centro Comercial
+Fri Apr 04 2025 18:51:03 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1795.0580799557226,3,Norte,Outlet
+Sat Aug 09 2025 09:09:24 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,117.668690012398,3,Este,Flagship Store
+Tue Aug 12 2025 10:12:55 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1117.225080662534,2,Oeste,Online
+Tue Aug 19 2025 18:01:59 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1654.5561828281934,1,Sur,Centro Comercial
+Wed Mar 05 2025 04:06:29 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,127.65408179465281,3,Norte,Centro Comercial
+Wed Mar 26 2025 19:33:45 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,641.6214568239842,2,Este,Centro Comercial
+Tue Jun 24 2025 02:20:13 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,516.4336398560722,2,Este,Online
+Sun Jan 26 2025 04:29:39 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,54.21553764729491,1,Sur,Flagship Store
+Tue Apr 15 2025 00:33:17 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1888.6917853106188,1,Norte,Outlet
+Sat Jun 14 2025 01:24:51 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2187.657531119671,3,Oeste,Flagship Store
+Sun Jul 13 2025 01:32:00 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,739.0433835482493,1,Oeste,Outlet
+Fri Jul 25 2025 12:59:24 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1225.2870871882467,1,Oeste,Centro Comercial
+Sun May 04 2025 10:22:00 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2294.459118815371,3,Oeste,Online
+Thu Apr 24 2025 18:16:56 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2269.2976543239565,3,Sur,Online
+Tue Mar 04 2025 09:32:02 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1583.754390697655,3,Oeste,Flagship Store
+Thu Feb 13 2025 14:16:12 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,383.73714156423205,3,Oeste,Online
+Wed Jun 04 2025 19:41:49 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1577.2493462172076,2,Oeste,Flagship Store
+Fri Aug 08 2025 03:25:16 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,956.1253928767976,2,Norte,Outlet
+Fri May 09 2025 23:07:35 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1477.142262500083,1,Norte,Flagship Store
+Thu Apr 10 2025 08:53:26 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2105.68025688905,1,Este,Outlet
+Thu Jul 24 2025 01:27:10 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1305.5576726540642,2,Norte,Centro Comercial
+Tue Jan 28 2025 23:48:14 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1629.7543267070496,3,Norte,Online
+Tue Jun 17 2025 10:19:24 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1165.3601809421368,3,Este,Online
+Sun Jul 13 2025 21:01:43 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2146.5120783496636,1,Oeste,Centro Comercial
+Sun Apr 13 2025 21:37:46 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,388.1948057097331,1,Oeste,Outlet
+Thu Jun 19 2025 18:57:05 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,146.8600056660025,2,Este,Online
+Tue Apr 22 2025 08:03:23 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1519.0006188139705,1,Oeste,Centro Comercial
+Wed Feb 19 2025 11:13:35 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,478.4687744004693,1,Este,Outlet
+Wed Aug 13 2025 15:35:32 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1331.165222333,1,Sur,Flagship Store
+Wed Aug 13 2025 22:34:22 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1732.1397964833172,2,Norte,Centro Comercial
+Wed Jun 18 2025 22:49:44 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1850.0633537237277,1,Este,Outlet
+Tue May 27 2025 20:30:40 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2464.3935130491927,3,Sur,Flagship Store
+Sat Jul 26 2025 14:26:43 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,485.7580170465894,3,Este,Flagship Store
+Sun Jun 22 2025 22:35:49 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,279.31034790819433,1,Este,Outlet
+Fri Aug 15 2025 17:43:43 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2283.3000673472925,2,Sur,Online
+Fri Jan 10 2025 03:29:25 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,2073.8132367582402,3,Este,Online
+Sat Apr 12 2025 04:22:43 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1474.813919024888,1,Sur,Centro Comercial
+Mon Jun 02 2025 21:12:23 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,694.5984784127285,3,Norte,Online
+Fri Aug 15 2025 05:01:54 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1377.2306544917044,1,Sur,Outlet
+Fri Jul 18 2025 06:16:10 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1588.6947647346046,2,Norte,Centro Comercial
+Tue May 06 2025 10:40:16 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1545.765633072393,3,Este,Flagship Store
+Thu Apr 10 2025 17:18:25 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2415.8887678714595,3,Este,Flagship Store
+Sat May 24 2025 22:29:23 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1463.0042331759696,3,Oeste,Online
+Mon Jul 14 2025 15:38:01 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,991.0999043479011,2,Oeste,Flagship Store
+Mon Apr 21 2025 17:27:47 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1263.2007801132058,3,Oeste,Online
+Mon Jan 20 2025 22:13:34 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1336.7747596011839,3,Este,Centro Comercial
+Thu Aug 07 2025 22:11:06 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1251.492204207191,3,Norte,Online
+Sat Nov 09 2024 09:03:06 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,693.9052050213178,3,Este,Online
+Sat May 03 2025 17:07:08 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,263.82145877356754,3,Sur,Outlet
+Sun Jul 27 2025 08:32:35 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2428.3408089087916,1,Sur,Flagship Store
+Thu Sep 26 2024 22:21:53 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2314.6476136093866,1,Sur,Flagship Store
+Mon Jul 07 2025 13:01:24 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1086.3429833600503,3,Norte,Flagship Store
+Sat Jun 07 2025 00:33:31 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1633.7528405299577,3,Oeste,Online
+Thu Jul 17 2025 19:17:42 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2292.7168510242795,2,Oeste,Online
+Thu Aug 07 2025 17:16:33 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1487.4363919258271,1,Oeste,Online
+Tue Dec 17 2024 00:05:45 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1647.8935697020238,2,Oeste,Outlet
+Wed Jul 30 2025 09:55:28 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,719.5043957795228,3,Oeste,Flagship Store
+Thu Jun 19 2025 18:17:51 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,2255.648246358917,1,Oeste,Online
+Wed Apr 02 2025 11:34:59 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1938.9137417702016,2,Sur,Outlet
+Mon Mar 31 2025 20:32:35 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,751.1245641819746,1,Norte,Flagship Store
+Sun Jul 20 2025 18:09:20 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,862.0080526700689,3,Este,Online
+Fri Aug 15 2025 08:48:55 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,84.24288511526996,1,Norte,Centro Comercial
+Sat Jun 21 2025 22:51:44 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,914.7518314769804,1,Norte,Flagship Store
+Mon Oct 21 2024 22:42:59 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1504.2687860607377,3,Oeste,Outlet
+Sun May 04 2025 20:27:44 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1479.9368029671243,3,Este,Centro Comercial
+Tue Jan 14 2025 04:23:31 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2259.1723312420777,2,Sur,Outlet
+Mon Jul 14 2025 23:20:37 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1291.282482887504,3,Oeste,Flagship Store
+Tue Feb 25 2025 20:30:39 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1027.1960087470165,2,Norte,Online
+Sat Aug 09 2025 17:41:02 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,138.1024489032616,2,Norte,Outlet
+Fri Aug 01 2025 20:35:00 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2323.148074138698,1,Oeste,Flagship Store
+Sat Mar 29 2025 11:25:16 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,702.13088562384,1,Norte,Centro Comercial
+Fri Aug 15 2025 10:24:26 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,242.45680990580317,1,Oeste,Flagship Store
+Fri Aug 08 2025 06:42:32 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,309.49814717208164,2,Oeste,Outlet
+Sun Jul 20 2025 15:09:06 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,722.4361560432388,2,Este,Outlet
+Sun Jul 20 2025 02:24:18 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,659.651827552836,1,Sur,Online
+Fri Apr 04 2025 15:25:39 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2026.010525166099,3,Sur,Centro Comercial
+Wed Jan 15 2025 21:12:53 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,857.6935230816933,3,Oeste,Flagship Store
+Mon May 19 2025 23:38:11 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,469.1964663345896,3,Sur,Flagship Store
+Mon Jul 28 2025 19:41:46 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,444.8338794716654,2,Este,Centro Comercial
+Fri Mar 21 2025 02:55:42 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,964.3697339086983,1,Sur,Flagship Store
+Tue Apr 29 2025 07:21:38 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1003.9797522269263,2,Este,Online
+Wed May 14 2025 12:58:43 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2142.2270239061872,3,Norte,Online
+Wed Jul 02 2025 05:42:54 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1866.7958141890285,2,Oeste,Flagship Store
+Thu Aug 07 2025 19:04:29 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1080.5122066976592,1,Oeste,Flagship Store
+Sun Jan 19 2025 08:05:23 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,686.4918338863204,3,Este,Online
+Sun Aug 03 2025 00:48:20 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1348.3631813816803,1,Sur,Online
+Sun Jul 27 2025 09:35:46 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1909.0115497251782,3,Norte,Centro Comercial
+Tue Jun 24 2025 21:27:12 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,200.68373471107583,1,Este,Flagship Store
+Thu Jul 24 2025 22:13:27 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,910.7669705714276,1,Norte,Centro Comercial
+Tue Jul 22 2025 03:33:12 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1679.2327406075412,1,Este,Flagship Store
+Thu Jun 05 2025 05:00:30 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,837.6374834836961,3,Sur,Online
+Wed Jul 16 2025 23:03:16 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,562.3801339074566,2,Este,Flagship Store
+Fri Jun 13 2025 02:23:50 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1868.8190715961828,3,Sur,Online
+Wed Mar 19 2025 08:50:48 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,838.99437994834,1,Oeste,Centro Comercial
+Sat Aug 09 2025 20:49:16 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1665.1386089235862,1,Este,Outlet
+Mon Nov 18 2024 03:22:37 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1792.2631911100327,2,Oeste,Online
+Sat Mar 01 2025 04:58:58 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,71.05305140506115,2,Este,Outlet
+Thu Aug 14 2025 16:05:56 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,768.9522050369607,2,Norte,Outlet
+Thu Jan 30 2025 14:29:28 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2231.1210344615147,3,Norte,Centro Comercial
+Sat May 31 2025 12:43:02 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,2179.3581465838024,2,Oeste,Centro Comercial
+Sun Aug 17 2025 02:51:36 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,536.2174653833756,3,Sur,Flagship Store
+Mon Apr 28 2025 14:32:49 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,179.45778983812878,3,Norte,Flagship Store
+Tue Oct 22 2024 18:59:25 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,414.06989091587775,1,Este,Centro Comercial
+Fri Dec 13 2024 12:00:52 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1860.675585407819,3,Oeste,Centro Comercial
+Sat May 10 2025 17:14:02 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1986.3834964027394,1,Este,Centro Comercial
+Fri Jun 13 2025 11:06:53 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2314.7905960831786,1,Norte,Outlet
+Sun Mar 30 2025 10:42:20 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1887.4426689720838,1,Este,Online
+Tue Apr 22 2025 00:57:21 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1665.3048770119622,1,Norte,Online
+Mon Apr 21 2025 09:42:57 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1284.1486939578426,3,Sur,Flagship Store
+Tue Feb 18 2025 19:26:16 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,266.50509083114304,1,Este,Flagship Store
+Wed Jul 23 2025 13:38:00 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,183.693267245026,3,Este,Centro Comercial
+Fri Jul 11 2025 02:28:20 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1834.4651844951902,3,Oeste,Centro Comercial
+Sun May 25 2025 01:33:31 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1234.2634358823789,2,Sur,Centro Comercial
+Sun Jul 13 2025 23:17:53 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,2296.9710582032258,1,Norte,Flagship Store
+Tue May 13 2025 21:44:52 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1238.0939020239832,3,Oeste,Flagship Store
+Mon Feb 24 2025 01:34:22 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1932.1760967186444,1,Sur,Flagship Store
+Tue Nov 26 2024 20:16:41 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,2487.7972438562238,3,Sur,Outlet
+Sat Apr 12 2025 12:59:11 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1842.2695137996886,2,Este,Centro Comercial
+Sat Jul 19 2025 20:30:29 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2178.30401992941,3,Sur,Flagship Store
+Tue Jun 10 2025 10:31:18 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,386.5365915234368,1,Este,Online
+Wed May 14 2025 14:21:17 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1829.0960739257725,1,Oeste,Flagship Store
+Sat Jul 19 2025 14:33:06 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1341.256850208257,1,Sur,Flagship Store
+Thu Dec 12 2024 16:24:41 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1313.1053820579746,3,Este,Centro Comercial
+Fri Jul 04 2025 06:38:15 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,385.60673221499593,2,Norte,Outlet
+Thu Jul 31 2025 22:45:08 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,359.6672164341401,3,Norte,Outlet
+Sun Mar 02 2025 04:36:32 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,911.0199577019171,2,Oeste,Flagship Store
+Thu Jun 05 2025 02:13:02 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1780.2448251210153,2,Norte,Centro Comercial
+Fri May 23 2025 02:24:47 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,860.8539091533645,3,Oeste,Flagship Store
+Tue Aug 05 2025 22:16:52 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1162.49246365433,1,Sur,Outlet
+Thu Jun 05 2025 16:34:59 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,611.1846314072691,1,Oeste,Online
+Tue Jul 01 2025 12:49:07 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,822.2534147412242,2,Norte,Outlet
+Sun Aug 17 2025 14:14:39 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2456.886936038668,1,Oeste,Outlet
+Fri Nov 22 2024 05:04:31 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1509.5751602640291,2,Norte,Centro Comercial
+Sat Jul 05 2025 17:27:06 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1956.706312069453,2,Oeste,Outlet
+Fri Jun 20 2025 13:40:00 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,656.3359908822977,2,Este,Online
+Tue Jul 29 2025 00:36:21 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1946.4096661145072,2,Oeste,Centro Comercial
+Sun Jun 01 2025 12:58:18 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,860.453393874416,3,Norte,Flagship Store
+Tue Aug 19 2025 04:17:40 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1441.7705263526427,2,Este,Flagship Store
+Sun Mar 02 2025 14:50:59 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1079.0477022464208,1,Este,Online
+Tue Dec 24 2024 13:46:41 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,523.8213454031998,1,Este,Online
+Sat Jun 21 2025 07:03:46 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1032.917708732105,2,Norte,Centro Comercial
+Sun Nov 10 2024 10:09:18 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2159.0882438861768,1,Sur,Centro Comercial
+Sat Jul 26 2025 18:29:52 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,857.8807881729631,2,Este,Centro Comercial
+Fri Jul 11 2025 04:33:57 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2098.1834308479843,3,Este,Centro Comercial
+Thu Jul 24 2025 23:37:52 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,418.0655434963703,1,Este,Flagship Store
+Fri Jun 20 2025 00:34:22 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,2189.977685962609,1,Norte,Flagship Store
+Mon Jan 06 2025 00:53:25 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,954.7910439022694,1,Norte,Outlet
+Mon Aug 04 2025 02:04:47 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1316.9539948695947,3,Este,Flagship Store
+Wed Jul 30 2025 07:38:43 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1093.0323081722406,1,Sur,Outlet
+Thu May 22 2025 16:02:12 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1526.56433491949,3,Sur,Online
+Fri Jul 04 2025 22:02:34 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,904.1736385667489,1,Norte,Flagship Store
+Fri Aug 15 2025 06:56:14 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1995.0021562756683,1,Oeste,Flagship Store
+Sun Dec 29 2024 05:27:26 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1810.9798533052822,2,Sur,Centro Comercial
+Mon Jun 16 2025 09:44:58 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1500.7832943341712,1,Oeste,Flagship Store
+Fri Aug 08 2025 04:28:46 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1253.273703305221,1,Este,Outlet
+Tue Jun 24 2025 11:33:45 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1533.0296599885914,2,Este,Centro Comercial
+Thu Apr 03 2025 14:08:31 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,2271.8682170614925,3,Sur,Centro Comercial
+Mon Aug 18 2025 12:19:41 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2319.2595907367963,2,Oeste,Online
+Sun Jul 06 2025 17:15:31 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2156.25655897465,1,Este,Flagship Store
+Wed Dec 18 2024 17:58:25 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2276.05231499198,3,Norte,Centro Comercial
+Thu Nov 28 2024 08:58:37 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,352.32619111557227,2,Sur,Flagship Store
+Tue Jun 10 2025 03:42:31 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,705.9367937093206,1,Oeste,Online
+Mon Apr 07 2025 08:47:55 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,217.05762563466516,1,Oeste,Outlet
+Sat May 24 2025 11:50:08 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,289.5501071805248,1,Norte,Outlet
+Sun Apr 27 2025 10:39:34 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1288.383412207092,2,Este,Centro Comercial
+Sat Feb 15 2025 00:31:33 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,2370.36397816927,3,Oeste,Centro Comercial
+Sat Jul 12 2025 17:01:42 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,2181.0356902060903,1,Oeste,Centro Comercial
+Sat Aug 09 2025 13:39:49 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1427.2191775471897,1,Sur,Flagship Store
+Mon Jul 28 2025 09:53:58 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1043.9699299364277,2,Sur,Centro Comercial
+Sun Jan 12 2025 18:01:21 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,555.5277248893336,2,Este,Outlet
+Fri Aug 15 2025 04:26:14 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,388.5516658830464,2,Oeste,Flagship Store
+Mon May 26 2025 23:17:11 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1378.9203025986315,1,Este,Centro Comercial
+Sat May 31 2025 06:42:59 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1713.801392467522,2,Norte,Flagship Store
+Thu Jul 24 2025 17:45:15 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2079.2064372653044,1,Este,Centro Comercial
+Sat Mar 15 2025 19:32:49 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2425.589072351088,3,Oeste,Centro Comercial
+Sat Apr 19 2025 11:34:45 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,91.69433553800965,3,Norte,Online
+Fri Aug 08 2025 19:22:04 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,312.54143784952055,1,Oeste,Online
+Mon Jul 07 2025 14:53:08 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,494.44987196910176,1,Este,Flagship Store
+Sun Jul 27 2025 18:43:05 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,134.45962751969623,1,Este,Outlet
+Mon Aug 11 2025 18:01:42 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,2117.4010854727126,1,Oeste,Outlet
+Thu Mar 27 2025 13:34:07 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1375.9817621644484,2,Oeste,Flagship Store
+Tue Aug 12 2025 06:32:18 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,764.1417363447197,2,Sur,Online
+Sat Aug 09 2025 13:33:10 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1224.537589937465,2,Oeste,Centro Comercial
+Wed Dec 18 2024 06:51:25 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,827.2911227906269,1,Este,Centro Comercial
+Sun May 18 2025 15:46:54 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,2107.5818812786188,2,Norte,Online
+Mon Jul 21 2025 16:54:52 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,2398.0033742045375,2,Este,Centro Comercial
+Mon Jun 09 2025 10:31:08 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1304.4443286701996,3,Este,Outlet
+Sun Aug 03 2025 07:07:31 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1324.7649714385684,1,Norte,Online
+Sun Jul 20 2025 16:15:00 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1349.847375590991,3,Sur,Online
+Sun Feb 16 2025 16:07:46 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1456.346329009216,2,Sur,Flagship Store
+Wed Aug 13 2025 04:42:55 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,632.6073910697193,3,Norte,Online
+Sun May 25 2025 17:28:00 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1156.4238120724726,2,Sur,Online
+Fri Feb 21 2025 11:13:56 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1256.535632929225,3,Este,Online
+Thu Jul 10 2025 16:18:11 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2164.188526102225,3,Norte,Outlet
+Thu Jul 24 2025 10:32:02 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1416.1423137821416,3,Sur,Centro Comercial
+Mon May 19 2025 13:39:40 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,1413.3902187668734,3,Oeste,Online
+Sat Aug 02 2025 04:06:54 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1780.4530210276462,3,Este,Flagship Store
+Sat Jan 18 2025 02:16:04 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1873.3875808503276,2,Este,Outlet
+Sat Jun 21 2025 05:28:02 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,2349.793130741965,3,Sur,Online
+Tue Aug 19 2025 12:41:52 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1667.0276208956793,3,Oeste,Centro Comercial
+Wed Jul 16 2025 22:41:25 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2355.4327529268467,2,Norte,Centro Comercial
+Thu Jul 31 2025 00:19:40 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,1882.9318072910955,3,Oeste,Centro Comercial
+Wed Jul 30 2025 00:58:15 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1501.9560921763707,3,Este,Flagship Store
+Tue Jul 22 2025 07:05:49 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2149.0854588278266,1,Este,Outlet
+Fri May 16 2025 07:49:02 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,569.4813693132812,2,Norte,Online
+Sun Aug 10 2025 01:46:23 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2030.412580726223,1,Oeste,Outlet
+Sun Jul 27 2025 12:16:11 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,552.9355229075097,2,Oeste,Outlet
+Wed Jan 01 2025 08:14:33 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,236.58341173117176,1,Este,Online
+Sun Jun 22 2025 12:18:40 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,668.0428430469773,2,Oeste,Centro Comercial
+Tue Aug 12 2025 00:28:41 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,318.0200495589579,2,Oeste,Outlet
+Mon Apr 21 2025 12:47:57 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1655.0550198446556,1,Este,Online
+Sat Aug 02 2025 19:58:14 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,492.93713843331943,1,Este,Outlet
+Wed Aug 06 2025 14:41:48 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,360.3187410578598,1,Oeste,Flagship Store
+Fri Apr 18 2025 02:20:50 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,900.9798583262002,2,Norte,Flagship Store
+Tue Aug 05 2025 15:10:36 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2298.764002311288,2,Sur,Outlet
+Wed Jul 30 2025 04:41:40 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2236.6509708554736,2,Este,Online
+Thu May 22 2025 19:37:42 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,51.30742985953101,2,Este,Online
+Fri May 23 2025 10:21:23 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1290.5413556774859,1,Oeste,Online
+Mon Aug 18 2025 02:25:07 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1307.9506105674225,3,Este,Outlet
+Wed Jan 22 2025 21:21:21 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,384.66759479409046,2,Norte,Centro Comercial
+Sat Dec 07 2024 20:36:17 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1888.5685304822937,3,Este,Outlet
+Sat May 24 2025 02:41:46 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1994.323363764573,1,Norte,Centro Comercial
+Wed Jul 16 2025 18:28:22 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1606.734244414167,3,Este,Online
+Mon Jul 07 2025 10:38:28 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1665.8776308578315,1,Norte,Online
+Wed Aug 13 2025 18:52:29 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,965.0997248162777,2,Oeste,Flagship Store
+Sun Mar 09 2025 22:29:51 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1684.628239839952,2,Oeste,Online
+Tue Jul 08 2025 06:11:33 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,2166.7576641004603,3,Este,Online
+Tue Apr 01 2025 12:57:19 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1866.19610316048,3,Sur,Flagship Store
+Thu Jan 23 2025 10:18:48 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,572.3712215808034,2,Oeste,Outlet
+Tue Jul 29 2025 17:52:35 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2048.249804141029,3,Norte,Outlet
+Fri May 16 2025 03:18:24 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,419.56092922543377,1,Norte,Flagship Store
+Tue Jun 17 2025 18:52:37 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,649.9877156868521,1,Oeste,Outlet
+Fri Jul 25 2025 11:15:19 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2415.5111439031616,2,Sur,Flagship Store
+Tue Jun 03 2025 17:29:21 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,652.7998503769411,1,Oeste,Flagship Store
+Mon Jul 07 2025 22:04:56 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1999.6809591513236,1,Oeste,Flagship Store
+Tue Aug 05 2025 15:13:56 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1740.5856059475962,3,Norte,Online
+Wed Jul 30 2025 23:23:10 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1124.1881202902746,1,Oeste,Centro Comercial
+Sat Jan 25 2025 18:25:26 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,408.82757198114405,1,Oeste,Online
+Sun Jun 22 2025 14:41:28 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1872.424997779097,3,Norte,Outlet
+Wed May 14 2025 18:20:09 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,711.1089189498609,3,Oeste,Online
+Fri Dec 27 2024 01:10:42 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1065.8641391281963,1,Oeste,Online
+Wed Aug 13 2025 00:42:17 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,503.57939649382786,1,Este,Flagship Store
+Tue Aug 12 2025 22:22:07 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,487.86814813567713,1,Oeste,Flagship Store
+Sun Aug 10 2025 00:42:02 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1383.0188259632316,3,Sur,Flagship Store
+Thu Jun 19 2025 11:12:59 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1501.3412470044614,3,Este,Centro Comercial
+Thu May 08 2025 03:48:14 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,527.1897772350092,3,Este,Flagship Store
+Mon Mar 10 2025 23:39:53 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,962.0465701095014,3,Norte,Centro Comercial
+Sun Apr 20 2025 08:29:28 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,590.8231040803946,1,Oeste,Flagship Store
+Fri Jun 13 2025 16:36:35 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,581.4033357589444,1,Oeste,Flagship Store
+Mon Jul 21 2025 11:52:28 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1029.1254580180585,2,Oeste,Centro Comercial
+Fri Jul 11 2025 02:19:29 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,735.9256005058508,1,Este,Outlet
+Wed Apr 16 2025 13:28:24 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,445.8622088149965,2,Sur,Outlet
+Sun Aug 17 2025 13:45:02 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,211.0611073766028,1,Norte,Centro Comercial
+Wed May 28 2025 16:23:39 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2487.882452650667,1,Oeste,Flagship Store
+Tue Jan 07 2025 21:57:44 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1671.5910179314303,2,Norte,Flagship Store
+Thu Jul 31 2025 21:59:16 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,230.35733072991457,1,Sur,Online
+Mon Aug 04 2025 13:45:29 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,201.61638660814364,2,Oeste,Outlet
+Mon Aug 11 2025 01:13:30 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1103.6138945746825,2,Norte,Online
+Sun Aug 03 2025 03:35:11 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,750.6920420048465,1,Oeste,Outlet
+Wed Apr 16 2025 21:54:05 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,385.15656750805016,1,Este,Online
+Thu Aug 07 2025 22:04:33 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1735.2367407263903,3,Este,Flagship Store
+Thu Jul 10 2025 08:35:46 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,676.6051028408648,1,Este,Outlet
+Wed Aug 06 2025 14:11:02 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1258.5153672333554,1,Norte,Online
+Sat Feb 08 2025 00:46:32 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,190.87316307797286,2,Norte,Centro Comercial
+Thu Jul 24 2025 07:32:08 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2173.9991140852458,1,Sur,Flagship Store
+Sat Oct 26 2024 14:54:33 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,511.5107988560568,3,Sur,Centro Comercial
+Fri Jul 25 2025 03:37:26 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1134.1569051689214,3,Sur,Centro Comercial
+Wed Apr 09 2025 11:16:27 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1302.2118461254595,3,Oeste,Flagship Store
+Sat Jun 21 2025 05:29:18 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,108.11533369037186,2,Este,Outlet
+Tue Jul 15 2025 13:46:17 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1938.8169068313325,2,Norte,Online
+Mon Feb 10 2025 03:37:57 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,881.9082639654108,1,Este,Flagship Store
+Tue Jul 15 2025 17:23:36 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1385.0153420625675,1,Oeste,Flagship Store
+Fri Jun 20 2025 16:52:14 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1427.599367255609,2,Norte,Outlet
+Sat Aug 09 2025 21:16:03 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,342.17781578675,1,Sur,Online
+Thu Jul 31 2025 19:36:30 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1104.4123852043058,2,Norte,Online
+Wed Jul 09 2025 18:00:44 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,361.5213006837784,3,Norte,Online
+Tue Jul 29 2025 17:12:56 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,602.824110751562,2,Oeste,Centro Comercial
+Tue Apr 08 2025 02:40:11 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,59.697909337412824,2,Oeste,Outlet
+Thu Dec 26 2024 04:24:15 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,858.0592247764573,1,Este,Outlet
+Sat Jun 14 2025 00:50:04 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,292.36825871846065,3,Norte,Online
+Mon Jul 14 2025 09:24:10 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1687.5269162449947,1,Sur,Outlet
+Tue Aug 12 2025 06:39:18 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,63.41614432452505,2,Este,Online
+Fri Jul 04 2025 17:27:44 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2203.7113456797574,2,Sur,Flagship Store
+Thu Jul 03 2025 23:12:49 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1297.338614077876,3,Sur,Online
+Tue Jun 17 2025 21:49:03 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1848.8408026127515,3,Sur,Flagship Store
+Tue Jan 21 2025 01:40:55 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2025.0873777331913,2,Este,Outlet
+Thu Nov 07 2024 22:11:52 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,183.4564376564663,2,Este,Online
+Wed Apr 23 2025 04:48:07 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1544.8391676690917,2,Sur,Flagship Store
+Wed May 14 2025 01:33:40 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1359.4036775262714,2,Este,Flagship Store
+Fri Jul 25 2025 04:20:39 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,443.8900633976963,2,Este,Outlet
+Wed Mar 12 2025 13:43:33 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,934.161380601981,1,Sur,Online
+Mon Jun 02 2025 17:43:20 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1380.0780912261864,2,Norte,Outlet
+Tue Jun 17 2025 00:57:47 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1761.7362195698292,2,Sur,Centro Comercial
+Sat Jul 26 2025 06:46:53 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,2162.4146450977923,3,Oeste,Outlet
+Tue Jan 21 2025 03:14:23 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,823.1250837108529,2,Norte,Outlet
+Tue Mar 11 2025 09:52:20 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2091.7386963451745,1,Sur,Centro Comercial
+Thu Jul 31 2025 09:33:29 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,2097.3305341261407,1,Norte,Online
+Mon Mar 24 2025 04:14:39 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,1744.7709440137364,1,Este,Flagship Store
+Wed Jan 01 2025 00:17:18 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,360.81532209833904,3,Sur,Centro Comercial
+Fri May 09 2025 12:06:08 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2342.111545483431,3,Este,Online
+Sun Jun 08 2025 17:52:15 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,881.7254034605036,1,Oeste,Outlet
+Fri Aug 01 2025 00:16:59 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1352.2094832021542,2,Norte,Outlet
+Tue Jun 03 2025 12:13:16 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,453.009151569874,2,Sur,Outlet
+Mon Dec 16 2024 14:51:48 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,650.2138215493565,1,Este,Centro Comercial
+Thu Aug 07 2025 01:24:42 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,80.07601162795805,3,Norte,Centro Comercial
+Tue Jun 10 2025 14:15:01 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,1497.97039561333,1,Sur,Outlet
+Mon Jun 23 2025 22:31:59 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,234.935893738519,2,Este,Online
+Sun Oct 13 2024 09:12:59 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,536.609858412949,1,Este,Flagship Store
+Sun Aug 17 2025 11:37:17 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,960.2046558190126,3,Oeste,Centro Comercial
+Fri Dec 13 2024 04:14:30 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2218.699013440749,1,Sur,Online
+Sun Aug 03 2025 02:55:25 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1889.5917740341463,2,Sur,Flagship Store
+Thu Jul 24 2025 18:20:58 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1394.5956219307327,3,Norte,Outlet
+Fri Aug 08 2025 09:15:59 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1107.504914653632,3,Sur,Online
+Tue Mar 18 2025 07:10:03 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1548.4758682137076,1,Sur,Centro Comercial
+Wed Aug 13 2025 23:32:56 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2265.23098077764,2,Este,Flagship Store
+Wed Apr 16 2025 00:29:59 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,456.608343832944,3,Este,Outlet
+Sat Apr 05 2025 13:58:54 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2176.9062963637393,3,Oeste,Centro Comercial
+Sat Jun 14 2025 11:30:09 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,545.9263304998167,1,Este,Centro Comercial
+Tue Jul 22 2025 03:11:13 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,89.34257578011831,1,Sur,Online
+Tue Aug 12 2025 16:15:28 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1158.6212533632695,1,Este,Flagship Store
+Fri Aug 01 2025 09:07:39 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,670.899410187863,1,Oeste,Flagship Store
+Tue Nov 19 2024 06:46:27 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1758.9195349792317,2,Oeste,Flagship Store
+Fri Dec 20 2024 18:37:15 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,2495.4725241741103,3,Oeste,Centro Comercial
+Mon Jan 20 2025 23:23:18 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,2030.901654314861,3,Oeste,Outlet
+Thu May 01 2025 17:15:36 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1330.631768299854,2,Oeste,Flagship Store
+Tue Aug 19 2025 08:29:57 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1824.9974631694888,1,Sur,Centro Comercial
+Sat Aug 09 2025 10:07:45 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,297.908168149832,3,Sur,Centro Comercial
+Mon Oct 21 2024 02:18:06 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2050.212844233257,2,Oeste,Online
+Sun Jul 27 2025 13:01:48 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,556.7281207745668,2,Oeste,Flagship Store
+Sun Jul 20 2025 13:23:01 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,2401.9704983908423,3,Sur,Centro Comercial
+Tue Aug 19 2025 18:48:14 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1096.6717136290317,3,Oeste,Flagship Store
+Sun May 11 2025 15:22:12 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1597.8915121134676,1,Oeste,Outlet
+Tue Jul 29 2025 01:52:02 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,2199.520069060629,3,Norte,Online
+Sun Aug 17 2025 02:31:21 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,625.7656698850386,2,Sur,Flagship Store
+Sun Apr 27 2025 20:00:41 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,500.8544733969445,2,Norte,Outlet
+Fri Jun 06 2025 14:13:08 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2111.9885699434276,3,Sur,Flagship Store
+Mon Apr 14 2025 03:19:19 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1842.7528095215196,2,Oeste,Outlet
+Sat Jul 26 2025 21:20:19 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1941.4433009728646,3,Sur,Outlet
+Thu Jul 31 2025 18:40:31 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2180.6995895627406,2,Oeste,Centro Comercial
+Fri Jul 25 2025 04:18:42 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1773.376498370352,2,Oeste,Flagship Store
+Thu Jul 31 2025 03:00:11 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1791.4989510273524,2,Este,Online
+Fri Jun 13 2025 06:25:52 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,507.1926691428861,1,Sur,Outlet
+Mon Apr 28 2025 09:35:30 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2242.7322515229826,3,Norte,Flagship Store
+Mon Feb 17 2025 21:30:36 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,884.1568749063629,1,Oeste,Centro Comercial
+Tue Aug 12 2025 07:11:33 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1328.788427327261,2,Sur,Centro Comercial
+Sat Jun 28 2025 18:06:01 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,2283.585862670971,3,Sur,Outlet
+Thu Jun 26 2025 22:01:00 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2403.6357005587683,3,Este,Outlet
+Sun Aug 17 2025 11:13:03 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,837.1798137906651,3,Este,Online
+Fri May 23 2025 00:16:54 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,510.65331302876626,3,Norte,Centro Comercial
+Thu Jan 23 2025 09:24:30 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1246.5494293419583,2,Este,Centro Comercial
+Thu Jul 24 2025 03:49:25 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,1347.972760555438,1,Norte,Online
+Thu Jun 26 2025 01:23:59 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,485.6470499997326,3,Oeste,Centro Comercial
+Wed Oct 16 2024 20:29:50 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2143.919011243778,3,Sur,Flagship Store
+Sun Feb 02 2025 08:07:36 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1509.1401998780382,2,Norte,Outlet
+Tue Jun 10 2025 01:12:43 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,1631.7010268705674,1,Este,Outlet
+Mon Apr 14 2025 11:51:45 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,390.5453671826939,1,Este,Online
+Tue Apr 15 2025 04:32:45 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,529.3514917797968,3,Sur,Outlet
+Wed May 14 2025 06:07:50 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2322.0585703678685,2,Oeste,Online
+Sun Jul 06 2025 04:26:56 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,2008.8210720266718,1,Sur,Centro Comercial
+Tue Jul 29 2025 20:32:09 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1160.6204078248572,1,Este,Flagship Store
+Tue May 13 2025 15:38:57 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,709.3712430718917,2,Este,Online
+Fri Apr 04 2025 20:41:23 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2096.440414431934,2,Este,Centro Comercial
+Sun Jun 15 2025 14:42:18 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,2091.805343849246,3,Oeste,Centro Comercial
+Thu Jan 30 2025 02:17:57 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2161.046941493935,3,Oeste,Outlet
+Tue Mar 25 2025 09:56:23 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1285.6678935090522,2,Norte,Flagship Store
+Sat May 03 2025 08:33:03 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,434.23393567223104,1,Norte,Centro Comercial
+Wed Mar 26 2025 07:01:07 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1151.270065112952,3,Sur,Online
+Thu May 08 2025 10:59:05 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,557.0970508686103,3,Este,Centro Comercial
+Sat Jul 19 2025 14:47:50 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1162.077339144355,2,Norte,Online
+Sat Aug 16 2025 10:07:11 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,874.4041286627643,3,Sur,Outlet
+Wed Jul 23 2025 18:32:07 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,1335.7154606017039,1,Norte,Centro Comercial
+Mon Jul 07 2025 03:36:52 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2257.2126921819586,3,Norte,Flagship Store
+Sat Apr 26 2025 06:09:12 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,644.7716087541492,2,Oeste,Online
+Wed Oct 09 2024 15:20:20 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1875.6232435711265,2,Sur,Centro Comercial
+Tue Feb 04 2025 19:52:05 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,100.37229777995755,1,Norte,Flagship Store
+Tue Mar 04 2025 05:06:08 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1549.1435981955299,2,Este,Outlet
+Sat Mar 22 2025 04:09:37 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,261.67461859886794,3,Norte,Outlet
+Thu Jul 10 2025 09:23:28 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,207.2927798574315,3,Norte,Flagship Store
+Tue Aug 19 2025 06:20:43 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1920.8660500063518,3,Sur,Flagship Store
+Mon Jan 13 2025 04:11:44 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2281.7093547011114,2,Oeste,Online
+Sat Aug 16 2025 10:30:57 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1355.9408757923643,2,Norte,Outlet
+Sun Jan 26 2025 18:47:05 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1229.3401867354398,3,Este,Online
+Fri Jun 27 2025 04:54:25 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,2098.724945167554,1,Este,Flagship Store
+Sun May 04 2025 04:42:32 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,876.9108979108515,1,Norte,Centro Comercial
+Fri Jun 20 2025 08:09:13 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2179.387236416053,2,Este,Online
+Wed Jul 09 2025 04:55:27 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1301.0813397291156,2,Este,Outlet
+Mon Jan 06 2025 06:26:36 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1399.0841211528957,1,Oeste,Flagship Store
+Thu Mar 27 2025 14:05:45 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2213.1896878466227,2,Norte,Online
+Mon Aug 11 2025 00:50:49 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1686.862228015187,2,Norte,Outlet
+Mon Aug 11 2025 18:05:26 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1165.4916046807464,3,Este,Centro Comercial
+Tue Aug 19 2025 14:22:25 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,299.8034590778317,3,Sur,Online
+Mon Jul 14 2025 17:47:52 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,52.451811629905414,2,Este,Online
+Wed Aug 13 2025 17:19:01 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2328.981141875128,2,Oeste,Online
+Tue Aug 19 2025 11:13:18 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,874.4021228988013,1,Oeste,Outlet
+Thu Jul 17 2025 13:46:43 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1050.9525722729531,3,Sur,Outlet
+Sun Apr 20 2025 16:51:09 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,266.663742357396,1,Este,Flagship Store
+Sat Jun 28 2025 06:13:20 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2150.8897972165155,1,Sur,Online
+Wed Jul 23 2025 04:33:08 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,1712.875919003941,1,Sur,Outlet
+Thu May 15 2025 07:36:01 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,669.6276830853283,1,Norte,Centro Comercial
+Wed Apr 30 2025 07:00:11 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1808.0501901681223,3,Este,Outlet
+Sun Jul 27 2025 22:45:08 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,625.3941227908708,1,Este,Centro Comercial
+Sat Aug 09 2025 02:02:30 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,818.4305385881978,1,Sur,Flagship Store
+Tue Jun 24 2025 07:16:27 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1684.8638634158738,1,Este,Flagship Store
+Sun May 04 2025 14:11:21 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,400.9754710685889,1,Norte,Online
+Wed Feb 19 2025 03:15:40 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,830.9665912475161,1,Norte,Online
+Mon Aug 11 2025 05:12:05 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,479.086588916082,3,Oeste,Outlet
+Sun Jun 15 2025 07:40:23 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,678.0257960476309,1,Este,Outlet
+Sun Jul 13 2025 20:48:37 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2099.0984274426237,2,Este,Centro Comercial
+Thu Apr 17 2025 08:32:09 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,435.2051802174656,1,Oeste,Outlet
+Sun Dec 08 2024 11:07:34 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,815.6008793076383,2,Norte,Outlet
+Tue Jun 10 2025 01:45:23 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,468.50296288124304,1,Oeste,Online
+Thu Mar 27 2025 00:07:16 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1540.5800450870665,1,Oeste,Centro Comercial
+Wed Jun 25 2025 01:31:30 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,629.1973729302903,2,Este,Outlet
+Thu Dec 05 2024 20:07:24 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1504.7453892647518,1,Sur,Flagship Store
+Mon Jul 14 2025 11:06:12 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1017.4452479010863,2,Oeste,Flagship Store
+Wed Nov 20 2024 05:53:04 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,805.2755616830931,3,Norte,Online
+Thu Jun 05 2025 10:41:29 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,439.997941946488,2,Oeste,Centro Comercial
+Sat Mar 22 2025 02:24:59 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2147.4404191409676,2,Sur,Centro Comercial
+Wed Apr 23 2025 11:22:46 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,2466.6827693382224,3,Oeste,Centro Comercial
+Wed Jun 18 2025 08:09:19 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,67.4916480437946,3,Sur,Centro Comercial
+Tue Jun 17 2025 03:12:14 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,424.498902285607,1,Norte,Centro Comercial
+Fri Aug 15 2025 23:24:04 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2305.1507777312536,2,Este,Outlet
+Sat Jul 05 2025 00:57:42 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1267.5714207498218,2,Sur,Online
+Wed Jun 18 2025 22:14:02 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2336.4723962674902,3,Oeste,Centro Comercial
+Thu Jul 31 2025 16:25:07 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1119.2955192210147,1,Norte,Centro Comercial
+Wed Feb 26 2025 10:17:00 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1860.447895466553,1,Este,Centro Comercial
+Sat Dec 28 2024 03:11:55 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,823.2024925526462,2,Sur,Centro Comercial
+Tue Dec 31 2024 03:25:37 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1582.756934310275,1,Sur,Centro Comercial
+Wed Feb 05 2025 20:03:11 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1114.341615067039,1,Sur,Online
+Thu Jul 31 2025 22:59:21 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,688.1344231467023,3,Norte,Centro Comercial
+Thu Aug 14 2025 14:13:01 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1153.7319430372854,3,Oeste,Online
+Fri Aug 08 2025 03:09:48 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,2332.185569317749,2,Este,Outlet
+Sat May 31 2025 20:37:40 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1438.7512035502655,2,Oeste,Outlet
+Mon Mar 24 2025 18:57:30 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2178.9847361481493,3,Sur,Centro Comercial
+Sun May 25 2025 10:07:20 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1307.4811371858182,2,Sur,Flagship Store
+Thu May 15 2025 06:52:56 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1979.9892445920343,2,Oeste,Outlet
+Mon Jun 16 2025 13:54:11 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2082.033520663581,3,Oeste,Outlet
+Wed Oct 02 2024 03:25:05 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1747.2319261884818,2,Este,Flagship Store
+Tue Aug 12 2025 16:00:37 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,368.014061128685,3,Este,Outlet
+Mon May 12 2025 04:13:18 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,697.8878050323078,3,Oeste,Flagship Store
+Wed Jul 09 2025 23:55:25 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,115.30611573211198,1,Norte,Centro Comercial
+Sat Aug 16 2025 06:24:38 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1931.763181482006,1,Norte,Centro Comercial
+Tue Jun 03 2025 19:54:38 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,377.44804867301053,1,Norte,Flagship Store
+Thu Jun 12 2025 16:53:19 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2157.5468847361035,1,Norte,Flagship Store
+Sun Jun 29 2025 15:06:23 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1435.7751047469428,3,Sur,Flagship Store
+Tue Aug 19 2025 15:40:46 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,613.3752711975733,1,Sur,Centro Comercial
+Thu May 15 2025 17:00:58 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,151.7046547294723,3,Oeste,Centro Comercial
+Tue May 20 2025 08:55:33 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2018.367243934519,1,Sur,Outlet
+Tue May 13 2025 17:23:23 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,371.58469779888196,2,Norte,Online
+Tue Jul 08 2025 06:44:44 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2481.3235381145496,1,Oeste,Online
+Tue Aug 19 2025 04:17:27 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,286.7321499076268,2,Sur,Outlet
+Wed Jul 09 2025 20:53:44 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,840.6255790524342,3,Norte,Online
+Thu Aug 07 2025 13:02:24 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2159.116102420317,2,Este,Flagship Store
+Sat Jun 14 2025 10:52:13 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,735.7534636121238,1,Sur,Flagship Store
+Sat Jan 11 2025 14:27:44 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2308.9506180969292,2,Oeste,Online
+Tue Jul 08 2025 03:53:03 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,96.07154066547503,2,Norte,Centro Comercial
+Sun Aug 03 2025 11:45:03 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1229.070298250596,2,Sur,Online
+Wed Dec 25 2024 03:41:37 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,374.1118553101631,2,Sur,Flagship Store
+Fri Aug 15 2025 02:09:27 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,389.36891772697277,3,Este,Online
+Mon Jun 09 2025 02:12:11 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,237.92692812675438,1,Sur,Flagship Store
+Fri Aug 08 2025 23:59:07 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2062.877787986177,2,Sur,Flagship Store
+Tue Aug 05 2025 19:51:50 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,2399.158459066064,2,Oeste,Centro Comercial
+Mon Aug 18 2025 00:15:42 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,234.0399702247348,3,Norte,Online
+Mon Aug 04 2025 04:19:58 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2342.9560288864263,1,Norte,Online
+Tue May 20 2025 08:25:03 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1603.9125311548094,1,Oeste,Online
+Thu Jan 16 2025 18:44:48 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1407.6459007353608,3,Oeste,Online
+Tue Aug 05 2025 08:11:45 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1974.430103083449,2,Este,Flagship Store
+Fri May 09 2025 08:38:30 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,271.0503579003455,1,Norte,Online
+Sun Jun 01 2025 12:32:37 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2409.9997567056726,2,Sur,Outlet
+Mon Jan 27 2025 08:49:15 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1521.741812006457,2,Norte,Centro Comercial
+Mon Aug 04 2025 12:31:02 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,128.58162060618997,1,Sur,Centro Comercial
+Fri Jul 18 2025 12:11:45 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,712.856963005559,3,Sur,Online
+Thu Jun 12 2025 16:42:51 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,838.3169271562479,2,Sur,Centro Comercial
+Sat Nov 02 2024 21:25:18 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,344.31884695510035,2,Este,Online
+Tue May 06 2025 14:26:50 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2010.5715366489583,1,Oeste,Centro Comercial
+Mon Feb 10 2025 06:18:24 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,76.94499735921886,3,Norte,Centro Comercial
+Mon Jul 28 2025 18:45:44 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,2471.3467711267563,3,Sur,Online
+Sun Aug 17 2025 16:20:04 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1471.2863999898743,1,Oeste,Centro Comercial
+Sun Aug 17 2025 21:56:37 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1296.1737308940544,2,Sur,Online
+Sun Jul 06 2025 00:08:47 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2267.4246324285764,2,Norte,Online
+Sat Jun 14 2025 11:27:52 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,729.7942403250732,1,Oeste,Online
+Sun Apr 20 2025 21:04:48 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,180.50126111869207,2,Oeste,Centro Comercial
+Thu May 22 2025 02:30:59 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,494.36834375465816,3,Oeste,Flagship Store
+Sun Aug 10 2025 00:33:14 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1274.1085600379681,3,Sur,Flagship Store
+Sat Mar 08 2025 16:38:45 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1570.0877763804576,1,Este,Flagship Store
+Thu Jul 17 2025 06:31:17 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2358.4438706884735,2,Sur,Outlet
+Fri Aug 08 2025 00:40:08 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1804.4175691133269,1,Este,Flagship Store
+Sat Mar 22 2025 02:48:12 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2223.2143971838323,2,Sur,Flagship Store
+Mon Feb 17 2025 16:54:40 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,426.391441427411,1,Norte,Flagship Store
+Tue Jul 15 2025 01:16:20 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,2086.2646355864968,3,Norte,Outlet
+Sun Jun 08 2025 08:32:42 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1314.1006546915323,3,Sur,Centro Comercial
+Tue Aug 19 2025 08:23:10 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1320.8786650302407,2,Sur,Outlet
+Thu Jun 19 2025 05:03:57 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,127.63673724042862,3,Sur,Centro Comercial
+Sun Jul 27 2025 10:32:18 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,142.41329275770755,3,Norte,Online
+Tue Aug 05 2025 19:18:49 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2191.505326478794,3,Este,Outlet
+Sun Mar 16 2025 22:14:29 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,2382.7478852550958,1,Este,Online
+Tue Aug 19 2025 18:46:01 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2104.8496338079444,1,Este,Online
+Wed Jul 02 2025 06:48:19 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,420.86252046685473,3,Este,Outlet
+Sun Mar 30 2025 16:44:11 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,938.6960935463588,2,Este,Centro Comercial
+Sat Jun 28 2025 15:37:46 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2014.210508714032,2,Oeste,Online
+Mon Aug 11 2025 01:38:02 GMT-0500 (hora estándar de Perú),Microsoft Surface Laptop,TECNOLOGIA,1724.98344547406,1,Norte,Centro Comercial
+Fri Jul 11 2025 01:19:08 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1329.662716442649,1,Norte,Flagship Store
+Sat Aug 16 2025 10:20:53 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1415.8511455051337,2,Este,Flagship Store
+Tue Jun 17 2025 21:56:44 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1637.0179816498537,2,Norte,Online
+Sat Jul 26 2025 10:31:59 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,773.3037417804044,1,Sur,Online
+Fri May 16 2025 22:55:16 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,668.3503837959506,2,Sur,Outlet
+Wed Jun 11 2025 18:50:13 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1087.0354500382725,3,Oeste,Flagship Store
+Sat Jun 14 2025 07:17:35 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2487.4848262863084,1,Oeste,Flagship Store
+Tue Jun 03 2025 18:03:17 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1077.055031553515,3,Oeste,Outlet
+Sat Aug 02 2025 13:10:21 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1216.3313698909833,2,Este,Centro Comercial
+Tue Jul 22 2025 14:30:48 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,746.9957152803056,2,Oeste,Centro Comercial
+Tue Jul 22 2025 17:24:45 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,441.98868808032876,3,Norte,Flagship Store
+Thu Feb 20 2025 06:19:32 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,964.2100130063844,3,Sur,Flagship Store
+Sat Aug 16 2025 22:40:10 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,894.7937969988448,2,Sur,Centro Comercial
+Mon Jun 30 2025 03:37:14 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,800.0609423726312,2,Norte,Flagship Store
+Mon Feb 10 2025 07:42:10 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1243.0733574864694,3,Sur,Online
+Thu Aug 14 2025 12:50:34 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,810.3097824297648,3,Sur,Centro Comercial
+Thu Jul 17 2025 00:14:50 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2328.9457769262667,3,Este,Online
+Wed Jul 30 2025 13:04:45 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,102.32899943350345,1,Este,Flagship Store
+Fri Dec 13 2024 03:10:43 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1656.8155783629793,3,Sur,Flagship Store
+Thu Feb 13 2025 03:04:38 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1546.9160121389957,3,Oeste,Flagship Store
+Thu Dec 12 2024 10:09:03 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1450.3630913506038,2,Oeste,Flagship Store
+Sun Jul 20 2025 03:56:01 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1022.4990975755402,2,Sur,Flagship Store
+Wed Jun 18 2025 14:58:55 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2400.1897939683,1,Sur,Flagship Store
+Sun Aug 03 2025 07:07:39 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1308.9173974113037,3,Norte,Centro Comercial
+Thu Jul 17 2025 09:11:43 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,266.59525648052073,1,Norte,Flagship Store
+Fri May 02 2025 10:05:31 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,2232.824311279291,3,Sur,Centro Comercial
+Wed Jul 02 2025 01:34:41 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,322.40565630854024,2,Sur,Outlet
+Sat May 24 2025 15:51:08 GMT-0500 (hora estándar de Perú),PlayStation 5,TECNOLOGIA,1638.4749007082867,2,Sur,Outlet
+Thu Jul 10 2025 12:07:47 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,2295.9682693625314,2,Este,Online
+Tue Aug 19 2025 15:24:54 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,1793.8005929732503,1,Sur,Outlet
+Sat Aug 09 2025 11:57:15 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1712.3650466867082,1,Este,Online
+Fri Jun 27 2025 14:17:47 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,955.2872064312445,1,Oeste,Online
+Mon Aug 04 2025 07:23:27 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,693.137481986232,1,Norte,Online
+Sun May 18 2025 13:51:31 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,645.7507613734787,2,Este,Centro Comercial
+Tue Mar 11 2025 05:01:04 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1470.1835259250595,3,Sur,Outlet
+Mon Jul 14 2025 23:04:49 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,71.02410921902178,1,Este,Centro Comercial
+Sat Aug 09 2025 12:04:27 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,839.6820701793839,3,Sur,Centro Comercial
+Fri Aug 15 2025 23:38:40 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,109.83942860881724,1,Norte,Flagship Store
+Mon Jul 14 2025 02:53:35 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,736.2565712462283,2,Oeste,Centro Comercial
+Wed Aug 13 2025 13:45:33 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,447.99310263186226,2,Norte,Flagship Store
+Tue May 06 2025 17:59:01 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,426.50988950392997,2,Oeste,Online
+Mon Jul 21 2025 10:30:00 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,200.52788151547782,3,Este,Online
+Fri Jun 27 2025 13:56:26 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,2498.356496511565,1,Norte,Online
+Thu Dec 05 2024 13:48:59 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1391.8520698031812,1,Este,Outlet
+Tue Jun 17 2025 22:29:40 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,2369.2970126760624,2,Norte,Outlet
+Mon Jul 28 2025 13:05:32 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1205.569177030589,3,Sur,Online
+Thu May 15 2025 05:16:06 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,582.1889662835953,3,Oeste,Flagship Store
+Sun Feb 16 2025 18:34:14 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,886.4609874006915,1,Norte,Outlet
+Tue Jul 15 2025 11:59:20 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1890.96537600098,3,Norte,Centro Comercial
+Mon Sep 02 2024 20:09:23 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,553.8211958962772,3,Sur,Centro Comercial
+Sun Jul 06 2025 08:38:13 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,365.8418180334989,3,Oeste,Centro Comercial
+Sat Aug 09 2025 15:50:27 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,670.6104425277723,2,Norte,Centro Comercial
+Fri Jul 11 2025 17:27:50 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,161.20797258871616,3,Norte,Centro Comercial
+Sun Jul 06 2025 04:45:43 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,2056.866517300072,3,Este,Outlet
+Mon Aug 18 2025 11:12:17 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,777.9256311345617,1,Norte,Outlet
+Wed Nov 20 2024 13:13:41 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2137.3338384505546,1,Oeste,Flagship Store
+Thu Aug 07 2025 03:01:02 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,668.0995618587406,3,Oeste,Online
+Sat Apr 19 2025 05:47:55 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,278.5286222112235,2,Este,Online
+Mon Aug 04 2025 14:36:01 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,843.546072883339,3,Este,Online
+Fri Jul 18 2025 11:01:32 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2027.0617542226446,3,Sur,Flagship Store
+Mon Oct 28 2024 23:05:37 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,2298.3019017207475,1,Sur,Online
+Sat Oct 19 2024 07:21:42 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,995.1973764518423,1,Sur,Online
+Thu Apr 10 2025 05:39:34 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,1501.6349964050269,1,Oeste,Flagship Store
+Sat Feb 15 2025 22:17:28 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,1588.4595091385042,3,Sur,Flagship Store
+Fri Feb 14 2025 07:12:27 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1954.647120781552,1,Oeste,Centro Comercial
+Tue Jun 24 2025 08:08:05 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1542.5870952864177,1,Este,Outlet
+Sat Aug 09 2025 13:24:07 GMT-0500 (hora estándar de Perú),Nintendo Switch OLED,TECNOLOGIA,1491.6162623360626,1,Este,Online
+Wed Jul 02 2025 16:16:54 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,1903.916278346313,3,Este,Outlet
+Mon Dec 30 2024 16:37:39 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,2092.0959360511324,2,Este,Online
+Thu May 01 2025 03:32:36 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2025.5263476960474,3,Este,Flagship Store
+Thu Dec 05 2024 05:59:12 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,397.06493444186907,3,Sur,Outlet
+Mon Apr 14 2025 00:56:58 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,788.2869696039772,2,Sur,Flagship Store
+Sat Apr 05 2025 19:43:38 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1461.938470972596,3,Norte,Online
+Tue Aug 19 2025 01:21:34 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,766.1737648640507,1,Sur,Outlet
+Wed Aug 06 2025 12:49:23 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,444.79640274277506,1,Sur,Centro Comercial
+Sat Aug 02 2025 14:13:51 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1747.2882727710828,1,Oeste,Online
+Tue Apr 15 2025 15:57:49 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2420.279030116919,1,Oeste,Online
+Thu Dec 26 2024 09:37:42 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,262.23446771733904,3,Sur,Centro Comercial
+Sat Apr 12 2025 17:03:42 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,1851.6014661021995,3,Sur,Centro Comercial
+Sat Apr 26 2025 23:15:27 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,795.4556930386129,3,Sur,Centro Comercial
+Wed Jul 16 2025 14:10:05 GMT-0500 (hora estándar de Perú),Philips Hue Kit,SMART_HOME,1746.1646104612796,2,Este,Online
+Sat Dec 07 2024 12:30:10 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,439.63087854654486,1,Norte,Flagship Store
+Sat Jul 05 2025 13:11:04 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,932.9401819073014,2,Este,Online
+Sat May 03 2025 11:59:02 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,569.7269765771301,3,Sur,Centro Comercial
+Tue Nov 19 2024 01:19:53 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,824.4239499809885,3,Sur,Online
+Sun Aug 03 2025 16:32:37 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,88.73356195312618,2,Sur,Online
+Wed Aug 13 2025 00:14:49 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,921.1471578271226,1,Este,Centro Comercial
+Tue Jul 29 2025 19:52:45 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1621.6157984195652,2,Oeste,Outlet
+Mon Jul 21 2025 04:59:49 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,1473.6642211456865,1,Oeste,Outlet
+Mon May 05 2025 12:39:27 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,1799.6355398973935,1,Norte,Centro Comercial
+Tue Jun 03 2025 10:11:48 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1982.9104349121578,3,Oeste,Flagship Store
+Fri Jul 25 2025 23:23:02 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1145.3222472295652,3,Este,Outlet
+Thu Jul 03 2025 23:22:22 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,658.8737449279402,2,Este,Centro Comercial
+Thu Jul 31 2025 16:38:26 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,208.32026738563175,1,Este,Centro Comercial
+Sun Nov 10 2024 03:13:02 GMT-0500 (hora estándar de Perú),Samsung Galaxy Watch,WEARABLES,1682.3186781833388,2,Sur,Flagship Store
+Sun Jul 20 2025 18:34:29 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,552.7926302315796,2,Oeste,Online
+Fri Jul 11 2025 12:27:00 GMT-0500 (hora estándar de Perú),Patagonia Fleece,RETAIL,989.676417182008,1,Oeste,Outlet
+Tue Feb 11 2025 12:59:42 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,2453.103661713618,2,Sur,Outlet
+Sat Aug 02 2025 11:41:05 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2398.2680893886613,1,Este,Flagship Store
+Mon Jul 07 2025 23:25:48 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,2338.8556471428205,1,Norte,Flagship Store
+Wed Jul 30 2025 19:19:35 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1992.4566126191578,3,Sur,Centro Comercial
+Wed Nov 20 2024 19:50:19 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2375.5362031912546,3,Oeste,Outlet
+Sat Jun 28 2025 10:11:40 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,2397.112826741092,1,Sur,Online
+Wed Mar 26 2025 02:03:13 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,2114.4962672026018,3,Norte,Flagship Store
+Fri Apr 25 2025 21:27:04 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2188.494609987112,2,Este,Outlet
+Sat Mar 15 2025 08:21:11 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2264.2838552964076,1,Norte,Outlet
+Thu Jul 03 2025 04:10:11 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1009.5215968827683,3,Este,Online
+Sat Aug 02 2025 05:13:04 GMT-0500 (hora estándar de Perú),Amazon Echo Dot,SMART_HOME,2420.651372420424,3,Sur,Online
+Tue Jul 29 2025 23:15:04 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,1827.4240802334805,1,Oeste,Online
+Fri Apr 11 2025 05:21:28 GMT-0500 (hora estándar de Perú),MacBook Pro M3,TECNOLOGIA,1568.3947582122512,2,Oeste,Outlet
+Thu Jan 16 2025 15:19:33 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,610.0995434716668,3,Norte,Outlet
+Wed Aug 13 2025 12:40:26 GMT-0500 (hora estándar de Perú),North Face Jacket,RETAIL,1098.0096220524074,2,Sur,Flagship Store
+Fri Jan 31 2025 10:20:55 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,2089.4535594678487,3,Norte,Outlet
+Tue May 20 2025 00:56:36 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1125.9332234156036,1,Sur,Centro Comercial
+Mon May 26 2025 18:08:00 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,409.67809258587243,3,Oeste,Centro Comercial
+Sat Mar 29 2025 00:12:01 GMT-0500 (hora estándar de Perú),Roborock S8,SMART_HOME,1590.7572864795957,2,Oeste,Outlet
+Sat Mar 29 2025 19:37:01 GMT-0500 (hora estándar de Perú),iPad Air,TECNOLOGIA,2090.4693569284905,1,Oeste,Centro Comercial
+Wed Mar 26 2025 15:25:02 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,2165.3152072556773,2,Oeste,Centro Comercial
+Tue Feb 25 2025 14:28:44 GMT-0500 (hora estándar de Perú),Samsung Galaxy Z Fold,TECNOLOGIA,1462.36853097341,1,Oeste,Flagship Store
+Tue Jun 03 2025 22:28:33 GMT-0500 (hora estándar de Perú),Zapatillas Nike Air,RETAIL,1864.0262110985216,1,Norte,Centro Comercial
+Sun Feb 16 2025 09:08:02 GMT-0500 (hora estándar de Perú),Xiaomi Smart Band,WEARABLES,452.0792416654255,1,Oeste,Outlet
+Tue Jan 21 2025 16:26:12 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1116.0675501754506,2,Este,Centro Comercial
+Fri Aug 15 2025 10:10:20 GMT-0500 (hora estándar de Perú),Fitbit Charge 6,WEARABLES,2391.1945412789823,2,Este,Online
+Sat Dec 07 2024 23:54:39 GMT-0500 (hora estándar de Perú),Google Pixel 8,TECNOLOGIA,1683.1172819161077,1,Este,Online
+Wed Feb 12 2025 03:33:10 GMT-0500 (hora estándar de Perú),Apple Watch Ultra,WEARABLES,966.0870011398342,2,Norte,Centro Comercial
+Wed Jul 16 2025 10:07:55 GMT-0500 (hora estándar de Perú),Garmin Forerunner,WEARABLES,1813.4892814724265,1,Oeste,Online
+Wed Jun 04 2025 01:46:55 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,1253.6990402811768,1,Oeste,Online
+Thu Aug 14 2025 09:10:53 GMT-0500 (hora estándar de Perú),Levi's 501,RETAIL,2059.9653144169656,2,Oeste,Flagship Store
+Thu Apr 03 2025 01:22:23 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,1962.4730171235562,1,Este,Outlet
+Thu Jan 23 2025 04:40:42 GMT-0500 (hora estándar de Perú),Roomba j9+,SMART_HOME,118.92894751003077,1,Sur,Outlet
+Thu Jul 24 2025 15:14:02 GMT-0500 (hora estándar de Perú),Adidas Ultraboost,RETAIL,61.855509318092174,2,Oeste,Outlet
+Sat Jun 07 2025 10:39:00 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,468.6710929118997,1,Norte,Centro Comercial
+Thu Jul 24 2025 03:39:50 GMT-0500 (hora estándar de Perú),Google Nest Hub,SMART_HOME,1399.4739407732227,1,Sur,Centro Comercial
+Sat Jan 25 2025 05:39:18 GMT-0500 (hora estándar de Perú),iPhone 15 Pro,TECNOLOGIA,763.0129827228241,1,Oeste,Centro Comercial
+Sun Oct 20 2024 20:52:27 GMT-0500 (hora estándar de Perú),Oculus Quest 3,TECNOLOGIA,1409.6616667778733,2,Oeste,Online
+Sun Aug 10 2025 21:32:18 GMT-0500 (hora estándar de Perú),Amazfit GTR,WEARABLES,2055.8068803749425,2,Sur,Outlet
+Wed Aug 06 2025 04:52:08 GMT-0500 (hora estándar de Perú),Lululemon Leggings,RETAIL,638.1659948666678,2,Este,Online
+Mon Jun 09 2025 21:31:28 GMT-0500 (hora estándar de Perú),Ring Doorbell,SMART_HOME,199.70047244884316,3,Oeste,Centro Comercial

@@ -1,0 +1,53 @@
+=== INSTALACIÓN DATACORP TENDENCIAS ===
+
+1. INSTALAR DOCKER DESKTOP:
+   - Descargar: https://www.docker.com/products/docker-desktop/
+   - Instalar y reiniciar la PC
+
+2. EJECUTAR EL PROYECTO:
+   - Abrir PowerShell como Administrador
+   - Navegar a la carpeta: cd C:\datacorp-tendencias
+   - Ejecutar: docker-compose up -d
+
+3. ESPERAR 5 MINUTOS para que todo se inicie
+
+4. EJECUTAR ANÁLISIS:
+   - docker exec namenode python /scripts/1-export-mongo-to-hdfs.py
+   - docker exec namenode python /scripts/2-analisis-tendencias.py
+
+5. VER RESULTADOS:
+   - Los archivos estarán en la carpeta data/
+   - tendencia_mensual.csv
+   - tendencia_mensual.png
+
+6. INTERFACES WEB:
+   - Hadoop: http://localhost:9870
+   - YARN: http://localhost:8088
+
+   # DataCorp - Análisis de Tendencias Portable
+
+## 🚀 Instalación Rápida
+
+1. **Tener Docker y Docker Compose instalados**
+2. **Descargar/Copiar esta carpeta completa**
+3. **Colocar `ventas_datacorp.csv` en la carpeta `data/`**
+4. **Ejecutar:** 
+   ```bash
+   ./run-analysis.sh
+
+##Comandos Manuales
+# Iniciar servicios
+docker-compose up -d
+
+# Instalar dependencias
+docker exec spark-master pip install pandas pymongo matplotlib
+
+# Importar datos
+docker exec spark-master python /scripts/0-import-ventas-to-mongo.py
+
+# Ejecutar análisis
+docker exec spark-master python /scripts/2-analisis-tendencias.py
+
+# Detener servicios
+docker-compose down
+
